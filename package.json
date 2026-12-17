@@ -1,0 +1,13 @@
+{
+  "name": "ustoz-laylo-3-tilli-repetitor",
+  "version": "1.0.0",
+  "description": "Arab, ingliz va rus tillari uchun shaxsiy repetitor (o'zbek tilida)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

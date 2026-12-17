@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ustoz-laylo
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: AI_PROVIDER
+        value: gemini
+      - key: APP_PASSWORD
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
