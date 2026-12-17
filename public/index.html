@@ -1,3 +1,50 @@
-🎓 Ustoz Laylo
-🏠 Bosh sahifa 📚 Darslar 🗂️ Lug'at 💬 Ustoz
-🔥 0 🌓
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ustoz Laylo — 3 tilli repetitor</title>
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">🎓 <span>Ustoz Laylo</span></div>
+    <nav id="nav">
+      <button data-view="home" class="active">🏠 <span>Bosh sahifa</span></button>
+      <button data-view="lessons">📚 <span>Darslar</span></button>
+      <button data-view="vocab">🗂️ <span>Lug'at</span></button>
+      <button data-view="tutor">💬 <span>Ustoz</span></button>
+    </nav>
+    <div class="tools">
+      <span id="streakBadge" class="badge" title="Kunlik seriya">🔥 0</span>
+      <button id="themeBtn" class="icon" title="Mavzu">🌓</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div id="toast" class="toast" hidden></div>
+  <script src="auth.js"></script>
+  <script src="data/en.js"></script>
+  <script src="data/ru.js"></script>
+  <script src="data/ar.js"></script>
+  <script src="data/en_a2.js"></script>
+  <script src="data/en_b1.js"></script>
+  <script src="data/en_b2.js"></script>
+  <script src="data/en_c1.js"></script>
+  <script src="data/ru_a2.js"></script>
+  <script src="data/ru_b1.js"></script>
+  <script src="data/ru_b2c1.js"></script>
+  <script src="data/ar_a2.js"></script>
+  <script src="data/ar_b1.js"></script>
+  <script src="data/ar_b2c1.js"></script>
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+  <script src="lesson.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  </script>
+</body>
+</html>
